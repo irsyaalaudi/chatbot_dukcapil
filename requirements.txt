@@ -1,0 +1,6 @@
+- menggunakan versi python 3.12.4
+
+- import numpy 2.1.2
+- sastrawi 1.0.1
+- scikit-learn 1.5.2
+- matplotlib 3.10.0
